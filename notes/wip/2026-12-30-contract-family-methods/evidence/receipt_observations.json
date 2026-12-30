@@ -1,0 +1,587 @@
+[
+ {
+  "family": "ftf",
+  "fixture": "delegated-buynow-sale-0x8980fccb.json",
+  "transaction": "0x8980fccbb738b5795117367766cc13f21e8cf7552ec97c9c36385d881510a9bc",
+  "block_number": 26501194,
+  "block_hash": "0x64b7f5b786f17bbb4aa887239393257720a82a3f8fb6a26e0d41a326c96732a3",
+  "canonical_block_hash": "0x64b7f5b786f17bbb4aa887239393257720a82a3f8fb6a26e0d41a326c96732a3",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xdab71595d18d5437589d8af7774495e0cfecdaf2": {
+    "owner_before_block": 26501193,
+    "owner_before": "0xb00b06073d459a5c0c9d6040b2a0e665642faced",
+    "owner_at_receipt_block": 26501194,
+    "owner_at_receipt": "0x63b7d0006102e672e6936fcfe6197e4c782f51d4",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x63b7d0006102e672e6936fcfe6197e4c782f51d4",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26501193,
+    "offer_before_block_hash": "0x9f4b84abc6ffd59aee7789b7e7cfc16b5dbe3d307b399d8ed564f427ff5b246b",
+    "offer_before": {
+     "active": true,
+     "price_wei": 150000000000000000
+    }
+   }
+  }
+ },
+ {
+  "family": "ftf",
+  "fixture": "direct-transfer-0xbba9a230.json",
+  "transaction": "0xbba9a23007a2b45073c4fc7761a9951769528e27524d462695cfa59cbcbc4ad7",
+  "block_number": 26517051,
+  "block_hash": "0x17a853611fc223b5ce31e5938da4ea4201c226d30626a4047608dd101bc2344b",
+  "canonical_block_hash": "0x17a853611fc223b5ce31e5938da4ea4201c226d30626a4047608dd101bc2344b",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xbac5f03192020af619fb53cf78943319f970c87d": {
+    "owner_before_block": 26517050,
+    "owner_before": "0x2775fb7e8ac8a3ab06c9bf324c5f2c568d3768df",
+    "owner_at_receipt_block": 26517051,
+    "owner_at_receipt": "0xe6e0cf42ef5bea0ec5c6566f083172dc933ebc6a",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xe6e0cf42ef5bea0ec5c6566f083172dc933ebc6a",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26517050,
+    "offer_before_block_hash": "0xa78cfebe3214b89f0da19623c574c55631d8ffc15b2a759898239a9d11b9f0f1",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "ftf",
+  "fixture": "face-0041-sale-0x60cdc00c.json",
+  "transaction": "0x60cdc00c10fcff6114047d79862dd01fb9c8b0e0d760cbfbfe912bb508642375",
+  "block_number": 26548137,
+  "block_hash": "0x942033972665ac6acffb50f48059e80ae33e2cb966f1f6b3a38a6bec7b5f355f",
+  "canonical_block_hash": "0x942033972665ac6acffb50f48059e80ae33e2cb966f1f6b3a38a6bec7b5f355f",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x8e428672f169be2245c82d07ecfd312fcec40041": {
+    "owner_before_block": 26548136,
+    "owner_before": "0xab1ef6a2bd769dce3da9cd96e8f16f00f50ee6e6",
+    "owner_at_receipt_block": 26548137,
+    "owner_at_receipt": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26548136,
+    "offer_before_block_hash": "0x36053785365f531f184a7ac047ee451a7ec356defcd8f07dbaeeabdba1693c56",
+    "offer_before": {
+     "active": true,
+     "price_wei": 80000000000000000
+    }
+   }
+  }
+ },
+ {
+  "family": "ftf",
+  "fixture": "face-439-batched-transfer-0x4c505d49.json",
+  "transaction": "0x4c505d49d376c832a8d87197d90192b360fd1d52cc5643771942f2514ad01782",
+  "block_number": 26523408,
+  "block_hash": "0xcd81daed7f88df8d0f2211986710322189d240ce4bfba8835142aa5714aed0a6",
+  "canonical_block_hash": "0xcd81daed7f88df8d0f2211986710322189d240ce4bfba8835142aa5714aed0a6",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x259a180dc24d2d48e66994bf6f34af22e0285f7a": {
+    "owner_before_block": 26523407,
+    "owner_before": "0x42d446798d4eca850d271cea64794bbd1b6ce2a7",
+    "owner_at_receipt_block": 26523408,
+    "owner_at_receipt": "0x5078d1e25a84a3aa133c9c5de5c46c84384ddd93",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x5078d1e25a84a3aa133c9c5de5c46c84384ddd93",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26523407,
+    "offer_before_block_hash": "0xed5cdadb171086f8721f848ee46dd105e9993d1cef303c5a5d74c5c57d883daa",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_delegated_transfer-0x23a0990b.json",
+  "transaction": "0x23a0990b40c48a529a83db3beaa432a174dcf22c409735f3bf8bf03795048b66",
+  "block_number": 26197391,
+  "block_hash": "0x03f8727bb6e63b8db84377f97f2315245a86dc0bee34b1c8012b66a46e8b5321",
+  "canonical_block_hash": "0x03f8727bb6e63b8db84377f97f2315245a86dc0bee34b1c8012b66a46e8b5321",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xdae0cae3253d60ba0b62dceb3a1eeb695854cf5c": {
+    "owner_before_block": 26197390,
+    "owner_before": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+    "owner_at_receipt_block": 26197391,
+    "owner_at_receipt": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26197390,
+    "offer_before_block_hash": "0x7b440503cf5ab984190e71b6363dc024da6e6944ed5cf22073f6eca2a26092de",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_delegated_transfer-0x79d7ced6.json",
+  "transaction": "0x79d7ced60f967b7313f1716856509eff77783ac4892f39e71668978d1668513d",
+  "block_number": 26197401,
+  "block_hash": "0xdd9ffe3aaa981056e863cac2e3dc0d71d825131d0843843c5fb702cf54946dc4",
+  "canonical_block_hash": "0xdd9ffe3aaa981056e863cac2e3dc0d71d825131d0843843c5fb702cf54946dc4",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x32cf9dece913e7655f4918006d9f2f52504a650a": {
+    "owner_before_block": 26197400,
+    "owner_before": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+    "owner_at_receipt_block": 26197401,
+    "owner_at_receipt": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26197400,
+    "offer_before_block_hash": "0xb6202c5ef87a0002783213622fc438e10b9d7d083afdc407e06945a2d16b2a74",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_delegated_transfer-0xb65f1d20.json",
+  "transaction": "0xb65f1d2081975cad55323c9212702b3d34d2a0d7684dbac36a2f49c2eefca903",
+  "block_number": 26197394,
+  "block_hash": "0xb3e5604e82dba582540491dd864b3db2325110e5155a603c3c6f06b33e2ac9cc",
+  "canonical_block_hash": "0xb3e5604e82dba582540491dd864b3db2325110e5155a603c3c6f06b33e2ac9cc",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x714ff84b08bbb1e770a17618896d15ef6f407c66": {
+    "owner_before_block": 26197393,
+    "owner_before": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+    "owner_at_receipt_block": 26197394,
+    "owner_at_receipt": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26197393,
+    "offer_before_block_hash": "0xecbf2725b507c952ede92d3161c1eed163f3e2adf32cc70b0e541f381ad82cbb",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_delegated_transfer-0xcb8edb00.json",
+  "transaction": "0xcb8edb00a9a595d42c8cb6eee529dfca067eff127e52ad12650937feea877caa",
+  "block_number": 26200387,
+  "block_hash": "0x22a693dc683de149e2d7c3a6e7fe44684d9bd7e91257c2c5f6895a4628a02426",
+  "canonical_block_hash": "0x22a693dc683de149e2d7c3a6e7fe44684d9bd7e91257c2c5f6895a4628a02426",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x0bc3618bceed7e9d82a14a2089f7f8db89cbc7d4": {
+    "owner_before_block": 26200386,
+    "owner_before": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+    "owner_at_receipt_block": 26200387,
+    "owner_at_receipt": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26200386,
+    "offer_before_block_hash": "0x9600320c9ce9dbac7f4697d7650428aabc543f5da3e6216a2e0ec29da1d87f8e",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_sale-0x01ec41b8.json",
+  "transaction": "0x01ec41b8210f052db4a1c384512b2f00fc49b7f4a43a249258671ee0e68cdbe9",
+  "block_number": 25161668,
+  "block_hash": "0x31baff66613e3af984e4c7f0e13591a03cac5d134b0270a454274a74d484d2e3",
+  "canonical_block_hash": "0x31baff66613e3af984e4c7f0e13591a03cac5d134b0270a454274a74d484d2e3",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x0bb8ebcf24af73ca052177e7ce4f7830ae8bb663": {
+    "owner_before_block": 25161667,
+    "owner_before": "0x1b4b3220292a30089061ce4d774d3a622dbae7d4",
+    "owner_at_receipt_block": 25161668,
+    "owner_at_receipt": "0x113c6e8d6acb173da6ced275c00aaead1fa831de",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x113c6e8d6acb173da6ced275c00aaead1fa831de",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 25161667,
+    "offer_before_block_hash": "0xe3a9f9e5e273b197b7c9f84d03468537d8952aba8fe83b15d26d12afa572199e",
+    "offer_before": {
+     "active": true,
+     "price_wei": 550000000000000000
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_sale-0x0299c690.json",
+  "transaction": "0x0299c690a8404fb21782eaea2ae5574d0624f6ad3f7d8d4750664568bcd987b9",
+  "block_number": 25000550,
+  "block_hash": "0xcfb995d8301ff0afc639cc0e8243b820d86aa0b767d191ac6aa1a11081c426aa",
+  "canonical_block_hash": "0xcfb995d8301ff0afc639cc0e8243b820d86aa0b767d191ac6aa1a11081c426aa",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xdfe9c0c0ad6b70ab09065b8c2c5dc95056d14ab4": {
+    "owner_before_block": 25000549,
+    "owner_before": "0x22a676b52392591bc6c7caf51c14b38f5e0f3716",
+    "owner_at_receipt_block": 25000550,
+    "owner_at_receipt": "0xf61030d320e71256a43ec22839db345d80ac84b3",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xf7425fb026f9297fcc57b14ace187215442586a2",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 25000549,
+    "offer_before_block_hash": "0x1b7663812f405da1d20b486cf3e6ece75394f3a1b5e406fe91d5bb833a437735",
+    "offer_before": {
+     "active": true,
+     "price_wei": 300000000000000000
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_sale-0x029c5d7d.json",
+  "transaction": "0x029c5d7d0691f6bc15597894478454895402437c03c6678d2cffe101776d2aaa",
+  "block_number": 25015202,
+  "block_hash": "0x338fa9ec3b4f75e1d33eb692a0ba8743ca0eb42ad42604c504614149c3ab1b05",
+  "canonical_block_hash": "0x338fa9ec3b4f75e1d33eb692a0ba8743ca0eb42ad42604c504614149c3ab1b05",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xd677e468b5b27e3ff2d66e225205657d01ce0ddf": {
+    "owner_before_block": 25015201,
+    "owner_before": "0x62a9c050f88dbf3244d1576bf5022825c4a924c1",
+    "owner_at_receipt_block": 25015202,
+    "owner_at_receipt": "0x111529b9cf2c1f57a9ec4bb9e6451b6178ca8832",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x111529b9cf2c1f57a9ec4bb9e6451b6178ca8832",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 25015201,
+    "offer_before_block_hash": "0x7eb8e59f08ebc1d611c02cf429755595253ed2d1677d9f59d4ac8f106d72141c",
+    "offer_before": {
+     "active": true,
+     "price_wei": 500000000000000000
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_transfer-0x0544e355.json",
+  "transaction": "0x0544e355901beb2d8f3ba8711a8c64a21e86278c62953102cde3ebf40548c3e9",
+  "block_number": 24889021,
+  "block_hash": "0xe9abdbd2029daa001a57a3a071a1b9ad1ceb2aaf921031e45932cd4b21308a7b",
+  "canonical_block_hash": "0xe9abdbd2029daa001a57a3a071a1b9ad1ceb2aaf921031e45932cd4b21308a7b",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xd4327bb70ef15c340588751ba2d3467f4360c746": {
+    "owner_before_block": 24889020,
+    "owner_before": "0x52079b2a727e1e391bb1c7b2f4d5d908f398d647",
+    "owner_at_receipt_block": 24889021,
+    "owner_at_receipt": "0xdf4c62f992ab29c3649db1fe65425c055b5c3913",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0xdf4c62f992ab29c3649db1fe65425c055b5c3913",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 24889020,
+    "offer_before_block_hash": "0xf5908c89e53dd6c66cf2986e7a108e4ff90c33eafa0a33c7017f737d0673a012",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_transfer-0x06263cae.json",
+  "transaction": "0x06263caed278ce67f8dbbfd0eadfb118882a230eaa2252fc3ce774dc985bbdb4",
+  "block_number": 24900363,
+  "block_hash": "0x740ef07f132a2c9806d73b9aa78463441312b79ce692962e59673208dd38181a",
+  "canonical_block_hash": "0x740ef07f132a2c9806d73b9aa78463441312b79ce692962e59673208dd38181a",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x1fdd54733c7a5c73a82e233bb639c9a178aed0bf": {
+    "owner_before_block": 24900362,
+    "owner_before": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+    "owner_at_receipt_block": 24900363,
+    "owner_at_receipt": "0x3634f315da51a174f1e260eca870436acd537012",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x2e04814471807ed38f38bd2355abdfce461b064b",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 24900362,
+    "offer_before_block_hash": "0x27e219e665be0b7bc1a7fb4ce9b6dac2694d08461dd0e40a117bba761ccae340",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_direct_transfer-0x12464e1d.json",
+  "transaction": "0x12464e1d692d02a2f84eff42b0f271433d2946d8343e6e8d86d84722a9a39a5d",
+  "block_number": 24903065,
+  "block_hash": "0x4ac1c58a0fa1cebc6e1e2b762ad938ea0b51ef2fcbfdbc4902062f3de203b0a7",
+  "canonical_block_hash": "0x4ac1c58a0fa1cebc6e1e2b762ad938ea0b51ef2fcbfdbc4902062f3de203b0a7",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0x28e4b0bc9e7ecdd9df0e9f84022ec2498e56ff8a": {
+    "owner_before_block": 24903064,
+    "owner_before": "0xa5fa9e8a1a8ed5175d6098986640eba4e4daa4d0",
+    "owner_at_receipt_block": 24903065,
+    "owner_at_receipt": "0x67ed7d5c5184191208102a36e7062f6fb4b64ad5",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x67ed7d5c5184191208102a36e7062f6fb4b64ad5",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 24903064,
+    "offer_before_block_hash": "0x49988690279fc771ebd24f39524972adc6fdc21387229fdbe5e1a891b80afbc1",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ },
+ {
+  "family": "aaa",
+  "fixture": "aaa_safe_transfer-0x759636a0.json",
+  "transaction": "0x759636a024573030259733a05ca89161ccef23f9f8f6f562c7938a76bac483ad",
+  "block_number": 26495322,
+  "block_hash": "0x48f24cfb13ab7c57f54e51effb5d464274c07de949631f2863171f74a3327c41",
+  "canonical_block_hash": "0x48f24cfb13ab7c57f54e51effb5d464274c07de949631f2863171f74a3327c41",
+  "canonical": true,
+  "status": "0x1",
+  "finalized_reference": {
+   "number": 26737009,
+   "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426",
+   "receipt_block_at_or_below_finalized": true
+  },
+  "works": {
+   "0xb11bb00be4f778c9cd8e5a0f7616338f875f22cc": {
+    "owner_before_block": 26495321,
+    "owner_before": "0x6b89b5f3083e41e150732de385abf2dca5015d78",
+    "owner_at_receipt_block": 26495322,
+    "owner_at_receipt": "0x3ef5f421e155ed29e6fa815fd875bfcd5f22ecd1",
+    "owner_at_finalized_block": 26737009,
+    "owner_at_finalized": "0x3ef5f421e155ed29e6fa815fd875bfcd5f22ecd1",
+    "offer_at_receipt": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_at_finalized": {
+     "active": false,
+     "price_wei": 0
+    },
+    "offer_before_block": 26495321,
+    "offer_before_block_hash": "0xe634022fe4a193dfd45db03753af1f382ae384736516fb013734854c0054ea92",
+    "offer_before": {
+     "active": false,
+     "price_wei": 0
+    }
+   }
+  }
+ }
+]

@@ -1,0 +1,23 @@
+{
+ "language": "Solidity",
+ "compiler": "solc",
+ "compilerVersion": "0.8.38+commit.1835d247",
+ "compilerSettings": {
+  "viaIR": true,
+  "metadata": {
+   "appendCBOR": true,
+   "bytecodeHash": "none",
+   "useLiteralContent": false
+  },
+  "optimizer": {
+   "runs": 200,
+   "enabled": true
+  },
+  "evmVersion": "prague",
+  "remappings": [
+   "forge-std/=lib/forge-std/src/"
+  ]
+ },
+ "name": "FaceToFace",
+ "fullyQualifiedName": "contracts/FaceToFace.sol:FaceToFace"
+}

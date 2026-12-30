@@ -1,0 +1,412 @@
+[
+ {
+  "transaction": "0x8980fccbb738b5795117367766cc13f21e8cf7552ec97c9c36385d881510a9bc",
+  "work": "0xdab71595d18d5437589d8af7774495e0cfecdaf2",
+  "key": "eip155:1/nmwork1:0xdab71595d18d5437589d8af7774495e0cfecdaf2",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   192
+  ],
+  "sale_logs": [
+   191
+  ],
+  "sale_canceled_logs": [],
+  "previous_owner": "0xb00b06073d459a5c0c9d6040b2a0e665642faced",
+  "recipient": "0x63b7d0006102e672e6936fcfe6197e4c782f51d4",
+  "owner_immediately_before": "0xb00b06073d459a5c0c9d6040b2a0e665642faced",
+  "owner_immediately_after": "0x63b7d0006102e672e6936fcfe6197e4c782f51d4",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": true,
+  "other_asset_logs": [],
+  "reasons": [
+   "SaleCompleted emitted by the work at log 191",
+   "buyNow call to the work in the transaction",
+   "expected one transferOwnership call to the work, found 0"
+  ],
+  "review": [],
+  "decision": "reject",
+  "family": "face-to-face",
+  "fixture": "delegated-buynow-sale-0x8980fccb.json"
+ },
+ {
+  "transaction": "0xbba9a23007a2b45073c4fc7761a9951769528e27524d462695cfa59cbcbc4ad7",
+  "work": "0xbac5f03192020af619fb53cf78943319f970c87d",
+  "key": "eip155:1/nmwork1:0xbac5f03192020af619fb53cf78943319f970c87d",
+  "call_path": "direct",
+  "ownership_logs": [
+   149
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x2775fb7e8ac8a3ab06c9bf324c5f2c568d3768df",
+  "recipient": "0xe6e0cf42ef5bea0ec5c6566f083172dc933ebc6a",
+  "owner_immediately_before": "0x2775fb7e8ac8a3ab06c9bf324c5f2c568d3768df",
+  "owner_immediately_after": "0xe6e0cf42ef5bea0ec5c6566f083172dc933ebc6a",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "face-to-face",
+  "fixture": "direct-transfer-0xbba9a230.json"
+ },
+ {
+  "transaction": "0x60cdc00c10fcff6114047d79862dd01fb9c8b0e0d760cbfbfe912bb508642375",
+  "work": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+  "key": "eip155:1/nmwork1:0x8e428672f169be2245c82d07ecfd312fcec40041",
+  "call_path": "direct",
+  "ownership_logs": [
+   188
+  ],
+  "sale_logs": [
+   187
+  ],
+  "sale_canceled_logs": [],
+  "previous_owner": "0xab1ef6a2bd769dce3da9cd96e8f16f00f50ee6e6",
+  "recipient": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+  "owner_immediately_before": "0xab1ef6a2bd769dce3da9cd96e8f16f00f50ee6e6",
+  "owner_immediately_after": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": true,
+  "other_asset_logs": [],
+  "reasons": [
+   "SaleCompleted emitted by the work at log 187",
+   "buyNow call to the work in the transaction",
+   "expected one transferOwnership call to the work, found 0",
+   "transaction sent ETH to the work"
+  ],
+  "review": [],
+  "decision": "reject",
+  "family": "face-to-face",
+  "fixture": "face-0041-sale-0x60cdc00c.json"
+ },
+ {
+  "transaction": "0x4c505d49d376c832a8d87197d90192b360fd1d52cc5643771942f2514ad01782",
+  "work": "0x259a180dc24d2d48e66994bf6f34af22e0285f7a",
+  "key": "eip155:1/nmwork1:0x259a180dc24d2d48e66994bf6f34af22e0285f7a",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   33
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x42d446798d4eca850d271cea64794bbd1b6ce2a7",
+  "recipient": "0x5078d1e25a84a3aa133c9c5de5c46c84384ddd93",
+  "owner_immediately_before": "0x42d446798d4eca850d271cea64794bbd1b6ce2a7",
+  "owner_immediately_after": "0x5078d1e25a84a3aa133c9c5de5c46c84384ddd93",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "face-to-face",
+  "fixture": "face-439-batched-transfer-0x4c505d49.json"
+ },
+ {
+  "transaction": "0x23a0990b40c48a529a83db3beaa432a174dcf22c409735f3bf8bf03795048b66",
+  "work": "0xdae0cae3253d60ba0b62dceb3a1eeb695854cf5c",
+  "key": "eip155:1/nmwork1:0xdae0cae3253d60ba0b62dceb3a1eeb695854cf5c",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   160
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+  "recipient": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "owner_immediately_before": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+  "owner_immediately_after": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_delegated_transfer-0x23a0990b.json"
+ },
+ {
+  "transaction": "0x79d7ced60f967b7313f1716856509eff77783ac4892f39e71668978d1668513d",
+  "work": "0x32cf9dece913e7655f4918006d9f2f52504a650a",
+  "key": "eip155:1/nmwork1:0x32cf9dece913e7655f4918006d9f2f52504a650a",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   135
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+  "recipient": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "owner_immediately_before": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+  "owner_immediately_after": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_delegated_transfer-0x79d7ced6.json"
+ },
+ {
+  "transaction": "0xb65f1d2081975cad55323c9212702b3d34d2a0d7684dbac36a2f49c2eefca903",
+  "work": "0x714ff84b08bbb1e770a17618896d15ef6f407c66",
+  "key": "eip155:1/nmwork1:0x714ff84b08bbb1e770a17618896d15ef6f407c66",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   322
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+  "recipient": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "owner_immediately_before": "0x7aef5c0a0d852bce93675a2bfd5d86b27a3cec28",
+  "owner_immediately_after": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_delegated_transfer-0xb65f1d20.json"
+ },
+ {
+  "transaction": "0xcb8edb00a9a595d42c8cb6eee529dfca067eff127e52ad12650937feea877caa",
+  "work": "0x0bc3618bceed7e9d82a14a2089f7f8db89cbc7d4",
+  "key": "eip155:1/nmwork1:0x0bc3618bceed7e9d82a14a2089f7f8db89cbc7d4",
+  "call_path": "delegation_manager",
+  "ownership_logs": [
+   702
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+  "recipient": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "owner_immediately_before": "0x0bc444b21ba8503170f23aa296afa459c92a8a74",
+  "owner_immediately_after": "0xc1ac4ee2964a5c51ac92dee406e218beda83e189",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_delegated_transfer-0xcb8edb00.json"
+ },
+ {
+  "transaction": "0x01ec41b8210f052db4a1c384512b2f00fc49b7f4a43a249258671ee0e68cdbe9",
+  "work": "0x0bb8ebcf24af73ca052177e7ce4f7830ae8bb663",
+  "key": "eip155:1/nmwork1:0x0bb8ebcf24af73ca052177e7ce4f7830ae8bb663",
+  "call_path": "direct",
+  "ownership_logs": [
+   122
+  ],
+  "sale_logs": [
+   121
+  ],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x1b4b3220292a30089061ce4d774d3a622dbae7d4",
+  "recipient": "0x113c6e8d6acb173da6ced275c00aaead1fa831de",
+  "owner_immediately_before": "0x1b4b3220292a30089061ce4d774d3a622dbae7d4",
+  "owner_immediately_after": "0x113c6e8d6acb173da6ced275c00aaead1fa831de",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": true,
+  "other_asset_logs": [],
+  "reasons": [
+   "SaleCompleted emitted by the work at log 121",
+   "buyNow call to the work in the transaction",
+   "expected one transferOwnership call to the work, found 0",
+   "transaction sent ETH to the work"
+  ],
+  "review": [],
+  "decision": "reject",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_sale-0x01ec41b8.json"
+ },
+ {
+  "transaction": "0x0299c690a8404fb21782eaea2ae5574d0624f6ad3f7d8d4750664568bcd987b9",
+  "work": "0xdfe9c0c0ad6b70ab09065b8c2c5dc95056d14ab4",
+  "key": "eip155:1/nmwork1:0xdfe9c0c0ad6b70ab09065b8c2c5dc95056d14ab4",
+  "call_path": "direct",
+  "ownership_logs": [
+   347
+  ],
+  "sale_logs": [
+   346
+  ],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x22a676b52392591bc6c7caf51c14b38f5e0f3716",
+  "recipient": "0xf61030d320e71256a43ec22839db345d80ac84b3",
+  "owner_immediately_before": "0x22a676b52392591bc6c7caf51c14b38f5e0f3716",
+  "owner_immediately_after": "0xf61030d320e71256a43ec22839db345d80ac84b3",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": true,
+  "other_asset_logs": [],
+  "reasons": [
+   "SaleCompleted emitted by the work at log 346",
+   "buyNow call to the work in the transaction",
+   "expected one transferOwnership call to the work, found 0",
+   "transaction sent ETH to the work"
+  ],
+  "review": [
+   "owner at the later custody observation differs from receipt recipient"
+  ],
+  "decision": "reject",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_sale-0x0299c690.json"
+ },
+ {
+  "transaction": "0x029c5d7d0691f6bc15597894478454895402437c03c6678d2cffe101776d2aaa",
+  "work": "0xd677e468b5b27e3ff2d66e225205657d01ce0ddf",
+  "key": "eip155:1/nmwork1:0xd677e468b5b27e3ff2d66e225205657d01ce0ddf",
+  "call_path": "direct",
+  "ownership_logs": [
+   136
+  ],
+  "sale_logs": [
+   135
+  ],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x62a9c050f88dbf3244d1576bf5022825c4a924c1",
+  "recipient": "0x111529b9cf2c1f57a9ec4bb9e6451b6178ca8832",
+  "owner_immediately_before": "0x62a9c050f88dbf3244d1576bf5022825c4a924c1",
+  "owner_immediately_after": "0x111529b9cf2c1f57a9ec4bb9e6451b6178ca8832",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": true,
+  "other_asset_logs": [],
+  "reasons": [
+   "SaleCompleted emitted by the work at log 135",
+   "buyNow call to the work in the transaction",
+   "expected one transferOwnership call to the work, found 0",
+   "transaction sent ETH to the work"
+  ],
+  "review": [],
+  "decision": "reject",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_sale-0x029c5d7d.json"
+ },
+ {
+  "transaction": "0x0544e355901beb2d8f3ba8711a8c64a21e86278c62953102cde3ebf40548c3e9",
+  "work": "0xd4327bb70ef15c340588751ba2d3467f4360c746",
+  "key": "eip155:1/nmwork1:0xd4327bb70ef15c340588751ba2d3467f4360c746",
+  "call_path": "direct",
+  "ownership_logs": [
+   115
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x52079b2a727e1e391bb1c7b2f4d5d908f398d647",
+  "recipient": "0xdf4c62f992ab29c3649db1fe65425c055b5c3913",
+  "owner_immediately_before": "0x52079b2a727e1e391bb1c7b2f4d5d908f398d647",
+  "owner_immediately_after": "0xdf4c62f992ab29c3649db1fe65425c055b5c3913",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_transfer-0x0544e355.json"
+ },
+ {
+  "transaction": "0x06263caed278ce67f8dbbfd0eadfb118882a230eaa2252fc3ce774dc985bbdb4",
+  "work": "0x1fdd54733c7a5c73a82e233bb639c9a178aed0bf",
+  "key": "eip155:1/nmwork1:0x1fdd54733c7a5c73a82e233bb639c9a178aed0bf",
+  "call_path": "direct",
+  "ownership_logs": [
+   641
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+  "recipient": "0x3634f315da51a174f1e260eca870436acd537012",
+  "owner_immediately_before": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+  "owner_immediately_after": "0x3634f315da51a174f1e260eca870436acd537012",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [
+   "owner at the later custody observation differs from receipt recipient"
+  ],
+  "decision": "review",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_transfer-0x06263cae.json"
+ },
+ {
+  "transaction": "0x12464e1d692d02a2f84eff42b0f271433d2946d8343e6e8d86d84722a9a39a5d",
+  "work": "0x28e4b0bc9e7ecdd9df0e9f84022ec2498e56ff8a",
+  "key": "eip155:1/nmwork1:0x28e4b0bc9e7ecdd9df0e9f84022ec2498e56ff8a",
+  "call_path": "direct",
+  "ownership_logs": [
+   569
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0xa5fa9e8a1a8ed5175d6098986640eba4e4daa4d0",
+  "recipient": "0x67ed7d5c5184191208102a36e7062f6fb4b64ad5",
+  "owner_immediately_before": "0xa5fa9e8a1a8ed5175d6098986640eba4e4daa4d0",
+  "owner_immediately_after": "0x67ed7d5c5184191208102a36e7062f6fb4b64ad5",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [],
+  "reasons": [],
+  "review": [],
+  "decision": "accept_as_transfer",
+  "family": "artificial-after-all",
+  "fixture": "aaa_direct_transfer-0x12464e1d.json"
+ },
+ {
+  "transaction": "0x759636a024573030259733a05ca89161ccef23f9f8f6f562c7938a76bac483ad",
+  "work": "0xb11bb00be4f778c9cd8e5a0f7616338f875f22cc",
+  "key": "eip155:1/nmwork1:0xb11bb00be4f778c9cd8e5a0f7616338f875f22cc",
+  "call_path": "safe_multisend",
+  "ownership_logs": [
+   689
+  ],
+  "sale_logs": [],
+  "sale_canceled_logs": [],
+  "previous_owner": "0x6b89b5f3083e41e150732de385abf2dca5015d78",
+  "recipient": "0x3ef5f421e155ed29e6fa815fd875bfcd5f22ecd1",
+  "owner_immediately_before": "0x6b89b5f3083e41e150732de385abf2dca5015d78",
+  "owner_immediately_after": "0x3ef5f421e155ed29e6fa815fd875bfcd5f22ecd1",
+  "same_block_ownership_changes_before": 0,
+  "same_block_ownership_changes_after": 0,
+  "listed_before_transfer": false,
+  "other_asset_logs": [
+   {
+    "log": 690,
+    "contract": "0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270"
+   },
+   {
+    "log": 691,
+    "contract": "0xa7d8d9ef8d8ce8992df33d8b8cf4aebabd5bd270"
+   }
+  ],
+  "reasons": [],
+  "review": [
+   "2 inner call(s) to other contracts",
+   "2 asset transfer log(s) from other contracts in the same receipt"
+  ],
+  "decision": "review",
+  "family": "artificial-after-all",
+  "fixture": "aaa_safe_transfer-0x759636a0.json"
+ }
+]

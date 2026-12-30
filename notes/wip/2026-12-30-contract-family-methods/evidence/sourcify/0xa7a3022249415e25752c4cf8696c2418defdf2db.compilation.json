@@ -1,0 +1,14 @@
+{
+ "language": "Solidity",
+ "compiler": "solc",
+ "compilerVersion": "0.8.34+commit.80d5c536",
+ "compilerSettings": {
+  "viaIR": true,
+  "optimizer": {
+   "runs": 200,
+   "enabled": true
+  }
+ },
+ "name": "ArtificialAfterAll",
+ "fullyQualifiedName": "ArtificialAfterAll.sol:ArtificialAfterAll"
+}

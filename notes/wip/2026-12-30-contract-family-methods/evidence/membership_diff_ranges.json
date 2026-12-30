@@ -1,0 +1,61 @@
+{
+ "ftf": {
+  "children": 512,
+  "compiled_bytes": 5023,
+  "length_mismatch": [],
+  "union_diff_ranges_vs_compiled": [
+   {
+    "start": 1876,
+    "end": 1907,
+    "length": 32
+   },
+   {
+    "start": 1944,
+    "end": 1963,
+    "length": 20
+   },
+   {
+    "start": 2532,
+    "end": 2551,
+    "length": 20
+   },
+   {
+    "start": 2589,
+    "end": 2620,
+    "length": 32
+   }
+  ]
+ },
+ "aaa": {
+  "children": 256,
+  "compiled_bytes": 22641,
+  "length_mismatch": [],
+  "union_diff_ranges_vs_compiled": [
+   {
+    "start": 659,
+    "end": 678,
+    "length": 20
+   },
+   {
+    "start": 717,
+    "end": 748,
+    "length": 32
+   },
+   {
+    "start": 2813,
+    "end": 2844,
+    "length": 32
+   },
+   {
+    "start": 22598,
+    "end": 22602,
+    "length": 5
+   },
+   {
+    "start": 22604,
+    "end": 22629,
+    "length": 26
+   }
+  ]
+ }
+}

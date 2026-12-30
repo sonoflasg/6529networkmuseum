@@ -1,0 +1,40 @@
+{
+ "ftf": {
+  "children": 512,
+  "checks_passed": {
+   "length": 512,
+   "diffs_only_in_slots": 512,
+   "seed_slots_equal_seed": 512,
+   "parent_slots_equal_parent": 512,
+   "parent_registry": 512,
+   "child_parent": 512
+  },
+  "failures": [],
+  "distinct_templates_seed_zeroed": [
+   "04253f3c2546d412e25e95e5501328e88bb9320db3f29c3eb68889831b2f7623"
+  ],
+  "distinct_metadata_variants": []
+ },
+ "aaa": {
+  "children": 256,
+  "checks_passed": {
+   "length": 256,
+   "diffs_only_in_slots": 256,
+   "seed_slots_equal_seed": 256,
+   "parent_slots_equal_parent": 256,
+   "parent_registry": 256,
+   "child_parent": 256
+  },
+  "failures": [],
+  "distinct_templates_seed_zeroed": [
+   "abee3a833ffb269a847dcca1bb94108a7e961141e66474a16fcc39feb5c0df7f"
+  ],
+  "distinct_metadata_variants": [
+   "535863b0b7e793117962cc928dae27e19f2baad2a9230269f24817b3c72686"
+  ]
+ },
+ "cross_family": {
+  "ftf_children_matching_aaa_length": 0,
+  "aaa_children_matching_ftf_length": 0
+ }
+}

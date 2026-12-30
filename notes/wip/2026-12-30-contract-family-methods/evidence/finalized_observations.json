@@ -1,0 +1,74 @@
+{
+ "finalized_block": {
+  "number": 26737009,
+  "hash": "0x210e71f9ec4750abadae897ba6610d8606ec642eb6d321cdb9e574b224dc5426"
+ },
+ "works": {
+  "Face to Face 0041": {
+   "address": "0x8e428672f169be2245c82d07ecfd312fcec40041",
+   "key": "eip155:1/nmwork1:0x8e428672f169be2245c82d07ecfd312fcec40041",
+   "code_bytes": 5023,
+   "runtime_sha256": "ad46f262e7f0427a0c857acddf139183769f7314c8ee3611aa397c41d4b101c2",
+   "runtime_keccak256": "a9f7113eeec5c666eceb088c7db3cf74e5fc4269f12431e139aab2b1a0c2eb3f",
+   "owner": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+   "parent": "0x42348fa4f0f60a04dd9e7468650728fabaccc796",
+   "parent_matches_family": true,
+   "seed": "0x1b4ac227b234bc23a394ef2271273c6a1d4e0a5ebc74cc33e8f78ea317e71702",
+   "parent_isFace": true,
+   "offer_active": false,
+   "offer_price_wei": 0,
+   "image_fn": "face()",
+   "image_bytes": 1024,
+   "image_sha256": "db11f5146de9bca76b1119c62c152bab6716f1588ab9e76b71aa9d050be80cb2"
+  },
+  "Face to Face D89E": {
+   "address": "0xc409a0e364359978c6ad49adf34fb16376c4d89e",
+   "key": "eip155:1/nmwork1:0xc409a0e364359978c6ad49adf34fb16376c4d89e",
+   "code_bytes": 5023,
+   "runtime_sha256": "0014524625b7af02c169d29184c557833d55cbe8e881f381e9a5c4d5a018c6f6",
+   "runtime_keccak256": "e47fdbf660a7d48f7b70af485a3476b4d6bfba5fe7af311d9e4510993a830156",
+   "owner": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+   "parent": "0x42348fa4f0f60a04dd9e7468650728fabaccc796",
+   "parent_matches_family": true,
+   "seed": "0x551accd8f7e253911fed3a21e35cdc4fa81b0cc4f829969485ed89f49ab54f30",
+   "parent_isFace": true,
+   "offer_active": false,
+   "offer_price_wei": 0,
+   "image_fn": "face()",
+   "image_bytes": 1024,
+   "image_sha256": "0738b812c74bb5423adaa3b39d48bb3eeb2c3893ae1272004b46d56f41ec319b"
+  },
+  "Artificial After All 3DE6": {
+   "address": "0xaf11b28dd2e5cd06b28a61b2090c548e06b73de6",
+   "key": "eip155:1/nmwork1:0xaf11b28dd2e5cd06b28a61b2090c548e06b73de6",
+   "code_bytes": 22641,
+   "runtime_sha256": "fcfb472269b341f6eaf849d9bf59fbd4d849d7932a56903b5110558cb7911168",
+   "runtime_keccak256": "3394c97cf04c0b361185a54cabea2f663f1cc6487bcaf730d991b599dd160b16",
+   "owner": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f",
+   "parent": "0xa7a3022249415e25752c4cf8696c2418defdf2db",
+   "parent_matches_family": true,
+   "seed": "0x0750e354d2231a8136e7dec57cdba9d9b0b604ac89d6aa0876b1bc4e9fe66a85",
+   "parent_isArtificial": true,
+   "offer_active": false,
+   "offer_price_wei": 0,
+   "image_fn": "artificial()",
+   "image_bytes": 1024,
+   "image_sha256": "5a24fcf58a5f00656ea470bc46f923df5b19e5f4b2090b62513433d85d1bd2ad"
+  }
+ },
+ "FaceToFace parent": {
+  "address": "0x42348fa4f0f60a04dd9e7468650728fabaccc796",
+  "code_bytes": 14549,
+  "runtime_sha256": "174f8d71d6af07f17809e06abf6c11482965896e895453fee9a9990dbe782630",
+  "runtime_keccak256": "0b1970d8c88e6bc4858715510cacb076b2a8d14fa5fff9ae26eaec71b5b3310f",
+  "frozen": true,
+  "artist": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f"
+ },
+ "ArtificialAfterAll parent": {
+  "address": "0xa7a3022249415e25752c4cf8696c2418defdf2db",
+  "code_bytes": 24067,
+  "runtime_sha256": "9fd30587420a8882bffc876279a65d7b71ec4aa6b8a9f90d5c6660b4301a8ede",
+  "runtime_keccak256": "5abfadad5265489ea5335a1ee7ef7464ed13b3dbaa63dda328965f2eea015b85",
+  "artist": "0x9d61df64ad9d952a363c2aadf678f33ba66e2a6f"
+ }
+}
